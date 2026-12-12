@@ -2,12 +2,13 @@
 
 # ⚡ AmyGraphics
 
-**85 Autonomous MCP Servers** for Cursor, Claude Code, Windsurf & AI Agents
+**74 Verified MCP Servers** for Cursor, Claude Code, Windsurf & AI Agents
 
-[![MCP Servers](https://img.shields.io/badge/MCP_Servers-85-22d3ee?style=for-the-badge)](https://mcp-hub.agentweb-hub.workers.dev)
-[![Smithery Quality](https://img.shields.io/badge/Smithery_Score-100%2F100-22c55e?style=for-the-badge)](https://smithery.ai)
+[![MCP Servers](https://img.shields.io/badge/MCP_Servers-74-22d3ee?style=for-the-badge)](https://mcp-hub.agentweb-hub.workers.dev)
 [![Cloudflare Edge](https://img.shields.io/badge/Cloudflare_Edge-Live_24%2F7-f38020?style=for-the-badge)](https://mcp-hub.agentweb-hub.workers.dev)
 [![Hire / Custom MCP Development](https://img.shields.io/badge/Hire%20%2F%20Custom%20MCP%20Development-f97316?style=for-the-badge)](mailto:amygraphics@gmail.com?subject=Custom%20MCP%20Development)
+
+**Direct HTTPS MCP URLs · No proxy required**  
 
 **[🌐 Hub](https://mcp-hub.agentweb-hub.workers.dev)** · **[📦 All Repos](https://github.com/AmyGraphics?tab=repositories)** · **[llms.txt](https://mcp-hub.agentweb-hub.workers.dev/llms.txt)**
 
@@ -336,7 +337,7 @@ Full catalog with copy-paste configs: **[mcp-hub.agentweb-hub.workers.dev](https
 |------|-------|
 | Free | $0 — 10 requests/day |
 | Pro (single server) | $7.99 lifetime |
-| All-Access Suite (all 60) | $14.99 lifetime |
+| All-Access Suite | $14.99 lifetime |
 
 💳 [Gumroad (PayPal & Cards)](https://amygraphics.gumroad.com/l/mcp-pro) · 🪙 Solana USDC accepted
 
