@@ -46,7 +46,6 @@
 
 | MCP Server | What it does |
 |---|---|
-| [`solana-radar-mcp`](https://github.com/AmyGraphics/solana-radar-mcp) | Solana DEX Intelligence, Live Token Prices, Trending Memecoins & Safety Sniffer |
 | [`auditforge-mcp`](https://github.com/AmyGraphics/auditforge-mcp) | Smart Contract Security, Honeypot Detection & Gas Optimizer |
 
 ## 📈 Sales & Growth
@@ -339,7 +338,6 @@ Full catalog with copy-paste configs: **[mcp-hub.agentweb-hub.workers.dev](https
 | Pro (single server) | $7.99 lifetime |
 | All-Access Suite | $14.99 lifetime |
 
-💳 [Gumroad (PayPal & Cards)](https://amygraphics.gumroad.com/l/mcp-pro) · 🪙 Solana USDC accepted
 
 <div align="center">
 
